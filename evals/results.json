@@ -1,0 +1,158 @@
+{
+  "strong": {
+    "screen_id": "scr-4886ab49",
+    "candidate_name": "Maya Chen (strong)",
+    "role_id": "applied-ai-engineer",
+    "role_title": "Applied AI Engineer",
+    "overall_score": 5.0,
+    "recommendation": "Strong yes",
+    "dimension_scores": {
+      "technical_depth": {
+        "name": "Technical depth",
+        "score": 5.0,
+        "n_answers": 6
+      },
+      "problem_solving": {
+        "name": "Problem-solving / follow-up quality",
+        "score": 5.0,
+        "n_answers": 6
+      },
+      "communication": {
+        "name": "Communication clarity",
+        "score": 5.0,
+        "n_answers": 4
+      },
+      "motivation_fit": {
+        "name": "Motivation / role fit",
+        "score": 5.0,
+        "n_answers": 1
+      }
+    },
+    "strengths": [
+      "Technical depth",
+      "Problem-solving / follow-up quality",
+      "Communication clarity",
+      "Motivation / role fit"
+    ],
+    "risks": [
+      "No dimension scored below 3."
+    ],
+    "scored_by": "llm-rubric",
+    "note": "LLM rubric score — scored by command-a-03-2025 against the published rubric, with evidence quoted from the answers. Not a hiring decision.",
+    "evidence": {
+      "q1_build_0_to_1": "We measured it with an A/B on CSAT and time-to-answer: the smaller reranker kept CSAT flat while p95 dropped 57%. If I rebuilt it today I'd add a learned router so easy queries skip the reranker entirely.",
+      "q2_retrieval": "I'd track recall@10 and nDCG on a 500-query labeled set, plus null-result rate and click-through in production. If retrieval regresses, the canary dashboard pages us before the weekly review.",
+      "q3_evals": "If offline evals improved but live feedback got worse, I'd check for distribution shift first — usually a new query type the eval set doesn't cover — then add those cases to the eval set before trusting the offline number again.",
+      "q4_production": "I'd add a monitor on hallucination rate per 1,000 summaries with an alert threshold, plus a shadow eval that runs every prompt change against the frozen set before it ships.",
+      "q5_motivation": "This role, because I want to own evals and retrieval for an agent product end to end. In the first three months I'd rebuild the eval harness so every release has a number attached, not a vibe."
+    },
+    "next_step_questions": [
+      "Dig into Technical depth: ask for a concrete example with numbers.",
+      "Probe Technical depth with a harder follow-up than the screen asked.",
+      "Check Technical depth against a real task from this team's backlog."
+    ]
+  },
+  "average": {
+    "screen_id": "scr-7135e899",
+    "candidate_name": "Alex Tan (average)",
+    "role_id": "applied-ai-engineer",
+    "role_title": "Applied AI Engineer",
+    "overall_score": 3.1,
+    "recommendation": "Yes",
+    "dimension_scores": {
+      "technical_depth": {
+        "name": "Technical depth",
+        "score": 2.7,
+        "n_answers": 6
+      },
+      "problem_solving": {
+        "name": "Problem-solving / follow-up quality",
+        "score": 3.3,
+        "n_answers": 6
+      },
+      "communication": {
+        "name": "Communication clarity",
+        "score": 3.5,
+        "n_answers": 4
+      },
+      "motivation_fit": {
+        "name": "Motivation / role fit",
+        "score": 3.0,
+        "n_answers": 1
+      }
+    },
+    "strengths": [
+      "No dimension scored 4 or above; see transcripts for detail."
+    ],
+    "risks": [
+      "Technical depth"
+    ],
+    "scored_by": "llm-rubric",
+    "note": "LLM rubric score — scored by command-a-03-2025 against the published rubric, with evidence quoted from the answers. Not a hiring decision.",
+    "evidence": {
+      "q1_build_0_to_1": "We looked at user feedback and it seemed fine. I would probably add more logging next time.",
+      "q2_retrieval": "I would check precision and recall on the test set and see if users click more.",
+      "q3_evals": "I would look at the live feedback and try to figure out what changed, maybe add those cases to the tests.",
+      "q4_production": "I would add some alerts on the output quality so we notice sooner.",
+      "q5_motivation": "I like LLM products and want to work on this team. In the first three months I'd learn the codebase and help ship features."
+    },
+    "next_step_questions": [
+      "Dig into Technical depth: ask for a concrete example with numbers.",
+      "Probe Technical depth with a harder follow-up than the screen asked.",
+      "Check Technical depth against a real task from this team's backlog."
+    ]
+  },
+  "weak": {
+    "screen_id": "scr-38bd72c4",
+    "candidate_name": "Sam Lee (weak)",
+    "role_id": "applied-ai-engineer",
+    "role_title": "Applied AI Engineer",
+    "overall_score": 1.0,
+    "recommendation": "No",
+    "dimension_scores": {
+      "technical_depth": {
+        "name": "Technical depth",
+        "score": 1.0,
+        "n_answers": 6
+      },
+      "problem_solving": {
+        "name": "Problem-solving / follow-up quality",
+        "score": 1.0,
+        "n_answers": 6
+      },
+      "communication": {
+        "name": "Communication clarity",
+        "score": 1.0,
+        "n_answers": 4
+      },
+      "motivation_fit": {
+        "name": "Motivation / role fit",
+        "score": 1.0,
+        "n_answers": 1
+      }
+    },
+    "strengths": [
+      "No dimension scored 4 or above; see transcripts for detail."
+    ],
+    "risks": [
+      "Technical depth",
+      "Problem-solving / follow-up quality",
+      "Communication clarity",
+      "Motivation / role fit"
+    ],
+    "scored_by": "llm-rubric",
+    "note": "LLM rubric score — scored by command-a-03-2025 against the published rubric, with evidence quoted from the answers. Not a hiring decision.",
+    "evidence": {
+      "q1_build_0_to_1": "I didn't really measure it.",
+      "q2_retrieval": "I guess I would check if it works.",
+      "q3_evals": "Not sure.",
+      "q4_production": "I don't know.",
+      "q5_motivation": "I want any LLM job, this one looks good."
+    },
+    "next_step_questions": [
+      "Dig into Technical depth: ask for a concrete example with numbers.",
+      "Probe Technical depth with a harder follow-up than the screen asked.",
+      "Check Technical depth against a real task from this team's backlog."
+    ]
+  }
+}
