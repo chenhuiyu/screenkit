@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ScreenKit MCP — first-round interviews as MCP tools</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <div>
+    <h1>ScreenKit MCP</h1>
+    <p class="sub">Give any AI agent a first-round interviewer. Eight MCP tools run a
+    structured screen, score it against a rubric, and return an evidence-backed summary.</p>
+    <p class="meta"><span class="badge">Agent Stack 48 · Track 2: Tools &amp; Toolkits for AI Agents</span>
+    <span class="badge ghost">LLM: Cohere command-a-03-2025</span>
+    <span class="badge ghost">Aster Labs is a fictional company — no real hiring here</span></p>
+  </div>
+</header>
+
+<main>
+  <section class="panel" id="interview-panel">
+    <h2>Run a screen</h2>
+    <div class="controls">
+      <label>Role
+        <select id="role-select"></select>
+      </label>
+      <label>Candidate name
+        <input id="candidate-name" value="Demo candidate">
+      </label>
+      <button id="start-btn" class="primary">Start screen</button>
+    </div>
+    <div class="demo-row">
+      <span>One-click demo (runs a full screen through the MCP tools):</span>
+      <button data-persona="strong">Strong candidate</button>
+      <button data-persona="average">Average candidate</button>
+      <button data-persona="weak">Weak candidate</button>
+    </div>
+    <div id="chat" class="chat"></div>
+    <div class="answer-row">
+      <input id="answer-input" placeholder="Type your answer here…" disabled>
+      <button id="send-btn" class="primary" disabled>Send answer</button>
+    </div>
+    <p id="status" class="status"></p>
+  </section>
+
+  <aside class="panel" id="side-panel">
+    <h2>Summary</h2>
+    <div id="summary"><p class="muted">Finish a screen and score it to see the summary here.</p></div>
+    <h2>MCP tool calls <button id="refresh-log" class="small">refresh</button></h2>
+    <p class="muted small">Every call below is real traffic between this demo agent and the
+    ScreenKit MCP server (stdio). The agent never touches interview state directly.</p>
+    <ol id="tool-log" class="tool-log"></ol>
+    <h2>Tools exposed</h2>
+    <ul id="tool-list" class="tool-list"></ul>
+  </aside>
+</main>
+
+<footer>
+  <p>ScreenKit MCP · Agent Stack 48 · <a href="/api/health">API health</a> ·
+  Source: <code>screenkit/mcp_server.py</code> (stdio) ·
+  Add to Claude Desktop with <code>python -m screenkit.mcp_server</code></p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
